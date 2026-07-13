@@ -61,7 +61,6 @@ Esse desafio permitiu:
 
 
 
-<a href="https://www.linkedin.com/in/ana-beatriz-m-p-ramos-936b13137/"><img src="https://img.shields.io/badge/-LinkedIn-67cb57?style=for-the-badge&logo=linkedin&logoColor=fff"></a>
 
 
 
